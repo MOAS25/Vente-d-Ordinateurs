@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechStore | Tienda de Ordenadores</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            min-height: 100vh;
+            background-image: url('240_F_214539382_aAbckE6uywG0w0B61ozJn82Dy0Wd73FY.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            color: #333;
+        }
+
+        body::before {
+            content: "";
+            position: fixed;
+            inset: 0;
+            background: rgba(0,0,0,0.45);
+            z-index: -1;
+        }
+
+        .navbar {
+            background-color: rgba(0,0,0,0.9);
+            color: white;
+            padding: 14px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+        }
+
+        .nav-logo {
+            font-size: 1.4em;
+            font-weight: 600;
+        }
+
+        .nav-links {
+            list-style: none;
+            display: flex;
+            gap: 25px;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: #ff4081;
+        }
+
+ 
+        header {
+            text-align: center;
+            padding: 70px 20px;
+            color: white;
+        }
+
+        header img {
+            max-width: 600px;
+            margin-bottom: 20px;
+        }
+
+        header h1 {
+            font-size: 2.4em;
+            font-weight: 600;
+        }
+
+      
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 40px auto;
+        }
+
+        .product {
+            background-color: white;
+            border-radius: 14px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+            padding: 20px;
+            margin-bottom: 30px;
+            display: flex;
+            gap: 25px;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .product:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 16px 35px rgba(0,0,0,0.25);
+        }
+
+        .product img {
+            width: 200px;
+            border-radius: 12px;
+            object-fit: cover;
+        }
+
+        .product-info {
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .product-info h2 {
+            font-size: 1.4em;
+            margin-bottom: 10px;
+        }
+
+        .product-info p {
+            margin: 6px 0;
+            font-size: 0.95em;
+        }
+
+        .price {
+            color: #e91e63;
+            font-size: 1.4em;
+            font-weight: 600;
+            margin-top: 10px;
+        }
+
+        .buy-button {
+            margin-top: 15px;
+            width: fit-content;
+            background: linear-gradient(135deg, #e91e63, #ff4081);
+            color: white;
+            padding: 12px 28px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 1em;
+            font-weight: 500;
+            transition: opacity 0.3s, transform 0.2s;
+        }
+
+        .buy-button:hover {
+            opacity: 0.9;
+            transform: scale(1.03);
+        }
+
+       
+        .footer {
+            background-color: rgba(0,0,0,0.95);
+            color: white;
+            padding: 40px 20px 15px;
+            margin-top: 60px;
+        }
+
+        .footer-content {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            gap: 30px;
+            text-align: center;
+        }
+
+        .footer h4 {
+            margin-bottom: 10px;
+        }
+
+        .footer i {
+            margin: 0 8px;
+            font-size: 1.2em;
+            cursor: pointer;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            margin-top: 20px;
+            font-size: 0.9em;
+            opacity: 0.8;
+        }
+
+      
+        @media (max-width: 768px) {
+            .product {
+                flex-direction: column;
+                align-items: center;
+                text-align: center;
+            }
+
+            .product img {
+                width: 100%;
+                max-width: 260px;
+            }
+
+            .nav-links {
+                display: none;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<nav class="navbar">
+    <div class="nav-logo">
+        <i class="fa-solid fa-laptop"></i> TechStore
+    </div>
+    <ul class="nav-links">
+        <li><a href="#"><i class="fa-solid fa-house"></i> Inicio</a></li>
+        <li><a href="#"><i class="fa-solid fa-laptop"></i> Productos</a></li>
+        <li><a href="#"><i class="fa-solid fa-tags"></i> Ofertas</a></li>
+        <li><a href="#"><i class="fa-solid fa-phone"></i> Contacto</a></li>
+    </ul>
+</nav>
+
+<header>
+    <img src="6b338585-38dc-4205-bf09-14f8ab086b02.png" alt="Logo TechStore">
+    <h1>Tu tienda profesional de informática</h1>
+</header>
+
+<div class="container">
+
+    <div class="product">
+        <img src="téléchargement.jpeg" alt="Portátil Gamer">
+        <div class="product-info">
+            <h2><i class="fa-solid fa-gamepad"></i> Portátil Gamer X</h2>
+            <p><i class="fa-solid fa-microchip"></i> Intel i7 · 16GB RAM · SSD 512GB · RTX 3060</p>
+            <div class="price">1200 €</div>
+            <button class="buy-button"><i class="fa-solid fa-cart-shopping"></i> Comprar</button>
+        </div>
+    </div>
+
+    <div class="product">
+        <img src="A.png" alt="Ultrabook">
+        <div class="product-info">
+            <h2><i class="fa-solid fa-feather"></i> Ultrabook Slim</h2>
+            <p><i class="fa-solid fa-microchip"></i> Intel i5 · 8GB RAM · SSD 256GB</p>
+            <div class="price">800 €</div>
+            <button class="buy-button"><i class="fa-solid fa-cart-shopping"></i> Comprar</button>
+        </div>
+    </div>
+
+    <div class="product">
+        <img src="1562-greed-mk2-pro-amd-ryzen-7-5700x-32gb-1tb-ssd-rtx-5070-windows-11-pro-caracteristicas.webp" alt="PC Pro">
+        <div class="product-info">
+            <h2><i class="fa-solid fa-desktop"></i> PC de Escritorio Pro</h2>
+            <p><i class="fa-solid fa-microchip"></i> Ryzen 7 · 32GB RAM · SSD 1TB</p>
+            <div class="price">1500 €</div>
+            <button class="buy-button"><i class="fa-solid fa-cart-shopping"></i> Comprar</button>
+        </div>
+    </div>
+
+</div>
+
+<footer class="footer">
+    <div class="footer-content">
+        <div>
+            <h4>Contacto</h4>
+            <p><i class="fa-solid fa-envelope"></i> contacto@techstore.com</p>
+            <p><i class="fa-solid fa-phone"></i> +34 600 000 000</p>
+        </div>
+
+        <div>
+            <h4>Síguenos</h4>
+            <i class="fa-brands fa-facebook"></i>
+            <i class="fa-brands fa-instagram"></i>
+            <i class="fa-brands fa-x-twitter"></i>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        © 2025 TechStore · Todos los derechos reservados
+    </div>
+</footer>
+
+</body>
+</html>
